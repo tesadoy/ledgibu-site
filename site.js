@@ -1,6 +1,1 @@
-(function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-  els.forEach(function(e){io.observe(e)});
-})();
+(function(){var r=document.querySelectorAll(".reveal");if(!("IntersectionObserver"in window)){r.forEach(function(e){e.classList.add("in")});return}var t=new IntersectionObserver(function(e){e.forEach(function(n){n.isIntersecting&&(n.target.classList.add("in"),t.unobserve(n.target))})},{threshold:.12});r.forEach(function(e){t.observe(e)})})();
